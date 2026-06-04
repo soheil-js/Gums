@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>GUMS | Find Your Vibe</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --bg:#000000;
+    --card:#0e0e0e;
+    --border:rgba(255,255,255,.18);
+    --text:#ffffff;
+    --muted:#a0a0a0;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Vazirmatn',sans-serif;
+    padding:18px;
+}
+
+.container{
+    border:1.5px solid rgba(255,255,255,.8);
+    border-radius:30px;
+    min-height:100vh;
+    padding:24px;
+}
+
+/* HEADER */
+
+.logo-area{
+    text-align:center;
+    margin-top:10px;
+}
+
+.logo{
+    width:130px;
+    height:130px;
+    /* border:2px solid white; */
+    border-radius:50%;
+    margin:auto;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:42px;
+    font-weight:700;
+
+    /* box-shadow:
+    0 0 20px rgba(255,255,255,.25),
+    0 0 40px rgba(255,255,255,.08); */
+}
+
+.slogan{
+    margin-top:18px;
+    color:#d9d9d9;
+    letter-spacing:4px;
+    font-size:.95rem;
+    font-family:'Outfit',sans-serif;
+    text-transform:uppercase;
+}
+
+
+/* NAV BUTTONS */
+
+.nav-buttons{
+    position:sticky;
+    top:12px;
+    z-index:999;
+
+    margin-top:35px;
+    margin-bottom:10px;
+
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+
+    backdrop-filter:blur(12px);
+}
+
+.nav-buttons a{
+    text-decoration:none;
+    color:white;
+    border:1px solid rgba(255,255,255,.15);
+    background: rgba(255,255,255,.04);
+    border-radius:16px;
+    padding:15px;
+    text-align:center;
+    font-size:1rem;
+    transition:.3s ease;
+    backdrop-filter:blur(10px);
+
+}
+
+.nav-buttons a:hover{
+    border-color:white;
+    transform:translateY(-2px);
+    box-shadow:0 0 15px rgba(255,255,255,.08);
+
+}
+
+/* SECTION */
+
+.section{
+    margin-top:50px;
+}
+
+.section-header{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-bottom:20px;
+}
+
+.icon{
+    font-size:2rem;
+}
+
+.section-title{
+    font-size:1.5rem;
+    font-weight:700;
+}
+
+.section-sub{
+    color:var(--muted);
+    font-size:.9rem;
+}
+
+/* IMAGE PLACEHOLDER */
+.logo{
+    width:220px;
+    height:220px;
+
+    margin:auto;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    border-radius:30px;
+
+    background:
+    linear-gradient(
+    145deg,
+    rgba(255,255,255,.03),
+    rgba(255,255,255,.01)
+    );
+
+    /* border:1px solid rgba(255,255,255,.08); */
+} 
+
+.logo img{
+    width:85%;
+    height:85%;
+
+    object-fit:contain;
+} 
+
+.category-image{
+    height:180px;
+    border-radius:24px;
+    border:px solid rgba(255,255,255,.12);
+    margin-bottom:20px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    overflow:hidden;
+    background:#000000;
+}
+
+.category-image img{
+    width:auto;
+    height:90%;
+    object-fit:contain;
+    border-radius: 20px;
+}
+
+.category-image img{
+    width:180px;
+    height:200px;
+    object-fit:contain;
+}
+
+/* MENU CARD */
+
+.menu-card{
+    background:var(--card);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:22px;
+    overflow:hidden;
+}
+
+.item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:16px 18px;
+    border-bottom:1px solid rgba(255,255,255,.05);
+}
+
+.item:last-child{
+    border:none;
+}
+
+.name{
+    font-size:1rem;
+}
+
+.price{
+    color:#d6d6d6;
+}
+
+/* FOOTER */
+
+.footer{
+    margin-top:60px;
+    text-align:center;
+    color:#9f9f9f;
+    font-size:.9rem;
+}
+
+.footer h3{
+    color:white;
+    margin-bottom:8px;
+}
+
+.category-image{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:25px 0;
+}
+
+.category-image img{
+    width:140px;
+    opacity:.95;
+}
+
+.nav-buttons.scrolled{
+    flex-direction:row;
+    justify-content:center;
+    gap:8px;
+
+    background:rgba(5, 5, 5, 0);
+
+    padding:8px;
+
+    border-radius:16px;
+}
+
+.nav-buttons.scrolled a{
+    padding:10px 12px;
+    font-size:.85rem;
+    white-space:nowrap;
+}
+
+
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="logo-area">
+
+        <div class="logo" class="logo-img">
+            <img src="images/logo.png" alt="">
+        </div>
+
+    </div>
+
+    <div class="nav-buttons">
+
+        <a href="#drinks">نوشیدنی‌ها</a>
+
+        <a href="#foods">غذاها</a>
+
+        <a href="#desserts">شیرینی و کیک‌ها</a>
+
+    </div>
+
+    <!-- DRINKS -->
+
+    <section id="drinks" class="section">
+
+        <div class="section-header">
+            <div>
+                <div class="section-title">نوشیدنی‌ها</div>
+                <div class="section-sub">Drinks</div>
+            </div>
+        </div>
+    
+        <div class="category-image">
+            <img src="images/drink.png" alt="نوشیدنی‌ها">
+        </div>
+        <div class="menu-card">
+            <div class="item"><span class="name">شیک موز</span><span class="price">350</span></div>
+            <div class="item"><span class="name">شیک شکلات</span><span class="price">320</span></div>
+            <div class="item"><span class="name">شیرموز</span><span class="price">280</span></div>
+            <div class="item"><span class="name">شیرموز بستنی</span><span class="price">350</span></div>
+            <div class="item"><span class="name">آب میوه</span><span class="price">150</span></div>
+            <div class="item"><span class="name">آیس آمریکانو</span><span class="price">160</span></div>
+            <div class="item"><span class="name">آیس لته</span><span class="price">200</span></div>
+            <div class="item"><span class="name">لته</span><span class="price"></span></div>
+            <div class="item"><span class="name">آمریکانو</span><span class="price"></span></div>
+            <div class="item"><span class="name">اسپرسو</span><span class="price">120</span></div>
+            <div class="item"><span class="name">نسکافه</span><span class="price">180</span></div>
+            <div class="item"><span class="name">چای ماسالا</span><span class="price">180</span></div>
+            <div class="item"><span class="name">دمنوش آرامش</span><span class="price">170</span></div>
+            <div class="item"><span class="name">چای بزرگ</span><span class="price">60</span></div>
+            <div class="item"><span class="name">چای کوچک</span><span class="price">30</span></div>
+            <div class="item"><span class="name">آب معدنی</span><span class="price"></span></div>
+            <div class="item"><span class="name">نوشابه</span><span class="price"></span></div>
+        </div>
+    
+    </section>
+
+
+
+    <section id="foods" class="section">
+
+        <div class="section-header">
+            <div class="icon"></div>
+
+            <div>
+                <div class="section-title">غذاها</div>
+                <div class="section-sub">Foods</div>
+            </div>
+        </div>
+
+        <div class="category-image">
+            <img src="images/food.png" alt="غذاها">
+        </div>
+        <div class="menu-card">
+            
+            <div class="item"><span class="name">املت</span><span class="price">180</span></div>
+            <div class="item"><span class="name">نیمرو</span><span class="price">160</span></div>
+            <div class="item"><span class="name">نیمرو شوید</span><span class="price">180</span></div>
+            <div class="item"><span class="name">سوسیس تخم مرغ</span><span class="price">250</span></div>
+            <div class="item"><span class="name">همبرگر</span><span class="price">350</span></div>
+            <div class="item"><span class="name">چیزبرگر</span><span class="price">400</span></div>
+            <div class="item"><span class="name">همبرگر مخصوص</span><span class="price">450</span></div>
+            <div class="item"><span class="name">چیزبرگر مخصوص</span><span class="price">500</span></div>
+            <div class="item"><span class="name">ساندویچ سوسیس</span><span class="price">280</span></div>
+            <div class="item"><span class="name">سیب زمینی</span><span class="price">200</span></div>
+
+        </div>
+
+    <!-- DESSERTS -->
+
+    <section id="desserts" class="section">
+
+        <div class="section-header">
+            <div class="icon"></div>
+
+            <div>
+                <div class="section-title">شیرینی و کیک‌ها</div>
+                <div class="section-sub">Desserts & Cakes</div>
+            </div>
+        </div>
+
+        <div class="category-image">
+            <img src="images/cake.png" alt="شیرینی و کیک‌ها">
+        </div>
+
+        <div class="menu-card">
+
+            <div class="item"><span class="name">خشکار مخصوص</span><span class="price">110</span></div>
+            <div class="item"><span class="name">وافل بزرگ</span><span class="price">400</span></div>
+            <div class="item"><span class="name">وافل کوچک</span><span class="price">200</span></div>
+            <div class="item"><span class="name">پنکیک</span><span class="price">250</span></div>
+            <div class="item"><span class="name">کیک شکلاتی</span><span class="price">200</span></div>
+            <div class="item"><span class="name">کیک روز</span><span class="price">---</span></div>
+            <div class="item"><span class="name">باقلوا</span><span class="price">80</span></div>
+
+        </div>
+
+    </section>
+
+    <div class="footer">
+        <h3>GUMS</h3>
+        Find Your Vibe
+    </div>
+
+</div>
+
+</body>
+<script>
+    const nav = document.querySelector('.nav-buttons');
+    
+    window.addEventListener('scroll',()=>{
+    
+        if(window.scrollY > 180){
+            nav.classList.add('scrolled');
+        }else{
+            nav.classList.remove('scrolled');
+        }
+    
+    });
+    
+    </script>
+</html>
